@@ -32,4 +32,4 @@ The script will start analyzing the verified contract scans across the selected 
 
 ### License
 
-This project is licensed under the MIT License. See the LICENSE file for details.
+Licensed under [MITNC-1.0](LICENSE), `LicenseRef-MITNC-1.0`.
